@@ -1,0 +1,172 @@
+<resources>
+    <string name="app_name">HiggsWellness</string>
+
+
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+
+    <string name="meditation" >
+        Welcome to our daily meditation session  \n\n
+        1.Our session begin from 8.00 am to 10.00pm \n\n
+        2.Meditation requires discipline and commitment. \n\n
+        3.Meditation reduces stress. \n\n
+        4.The brain is usually relaxed and peaceful during meditation. \n\n
+        5.The mind and body are in a comfort zone between worlds. \n\n
+        6.Its good for ones health mentally and physically.
+
+    </string>
+
+    <string name="hydration">
+        Hydration is healthy for the human body.\n\n
+        1.Drinking water is very good, it is a responsibility.\n\n
+        2.I recommend for to stay strong and energetic drink 9 glasses per day.\n\n
+        3.You dont need classes for hydration bruhh cmon this is your we talm bout.\n\n
+        4.Taste the feeling of drinking water carry your water bottle wherever you go.\n\n
+        5.Plants need water for life you to need water for your life.\n\n
+        6.It wont hurt for you to constantly drink water but dont drink plenty of water after meal if u wann adie do it.\n
+
+
+    </string>
+
+    <string name="start">
+        Come to our Gym tuition 2000 per week per month is 5000.\n\n
+        1.Start exercising dont be lazy , be active and energetic.\n\n
+        2.Exercise or working out brings discipline to yourself.\n\n
+        3.Exercise brings in relaxation of the brain and body\n\n
+        4.Exercise lead to stress free body , one can earn self control.\n\n
+        5.Niggas out here be getting big bodies just because of working out\n\n
+        6.One last thing eat alot of food inorder for your body to gain muscles.\n
+    </string>
+
+    <string name="daily">
+        Welcome to our daily activity where we will help you everyday with your schedule.\n\n
+        1.Wake up take a shower , Clean your teeth inshort be clean.\n\n
+        2.Eat your breakfast before leaving your house , mommy always says you cant go anywhere with an empty stomach.\n\n
+        3.Ensure that you have cleaned your bedroom leave in an organised manner\n\n
+        4.Go wherever you are going \n\n
+        5.Be back at home not too late but arrive not too early too\n\n
+        6.Ensure arriving you go take a shower , cook some food for your self and go to sleep early helps with body health\n
+    </string>
+
+    <string name="check">
+        Welcome to our check Activity\n\n
+        1.Honestly ion know what this means like what is check activity oh well ima say things just to finish up real quick\n\n
+        2.Always know what is your next plan to where you are going and check on your friends everytime\n\n
+        3.If you have little siblings or older check up on them if they are comfortable and are doing good\n\n
+        4.Ensure you to the hospital once a month just to check up on your self to be safe and healthy\n\n
+        5.Clean the environment whenever anytime , anywhere just do it\n\n
+        6.Lastly check up on old folks sya hiiii and get advice from them\n
+
+    </string>
+
+    <string name="weekly">
+        Welcome to our Weekly Activity\n\n
+        1.Have fun during the week\n\n
+        2.It helps becoz you are spending time with your friends\n\n
+        3.During the week one can find new activities like cooking , cleaning or watching\n\n
+        4.You can go to new places , visit the garden , the animal resorts or nice hotels with family\n\n
+        5.During the weekends you can take naps , go to parties withj friends\n\n
+        6.Follow the other activities given like health , exercise , check , daily and other more\n\n
+        7.Survive try hard to survive in this amazing and cruel world.\n
+    </string>
+
+
+
+    3 visits · 1 online
+
+</resources>
